@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this research code, please cite this repository."
+title: "TL-Adjusted Lasso for High-Dimensional Causal Effect Estimation"
+type: software
+authors:
+  - name: "YizAnn"
+repository-code: "https://github.com/YizAnn/TLAdjustedLasso"
+date-released: 2026-12-17
+keywords:
+  - causal inference
+  - covariate adjustment
+  - transfer learning
+  - lasso

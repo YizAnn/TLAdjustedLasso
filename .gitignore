@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+data/
+runs/
+/result/
+/table/
+/figure/
+/image/
+*.pending

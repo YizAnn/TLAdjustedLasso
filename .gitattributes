@@ -1,0 +1,3 @@
+* text=auto eol=lf
+legacy/*.py -text -whitespace
+results/historical/*.csv -text -whitespace
